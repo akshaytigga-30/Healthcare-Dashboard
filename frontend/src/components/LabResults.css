@@ -1,0 +1,60 @@
+.lab-results-card {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+}
+
+.lab-results-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.lab-results-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lab-result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.lab-result-name {
+  color: #444;
+  font-size: 14px;
+}
+
+.download-btn {
+  background: none;
+  border: none;
+  color: #00c29a;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.show-all-btn {
+  background-color: #00c29a;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #fff;
+  font-size: 13px;
+  margin-top: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.no-results-text {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  padding: 10px 0;
+}
